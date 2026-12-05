@@ -1,0 +1,32 @@
+/*
+ * Design tokens, taken from the GRIDS reference:
+ * light grey paper, pure black ink, 1px rules, one neo-grotesk, pill switches.
+ */
+:root {
+  --paper: #efefef;
+  --paper-deep: #e4e4e4;
+  --ink: #000000;
+  --ink-soft: #3d3d3d;
+  --muted: #5f5f5f; /* 5.6:1 on paper */
+  --white: #ffffff;
+  --warn: #8a2a00;
+
+  --rule: 1px solid var(--ink);
+  --rule-soft: 1px solid rgb(0 0 0 / 0.18);
+
+  --font: 'Helvetica Neue', Helvetica, 'Nimbus Sans', Arial, sans-serif;
+  --font-code: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Type scale (px at 16px root): 13 / 15 / 18 / 28 / 48 */
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+  --step-3: clamp(2rem, 1.2rem + 3vw, 3rem);
+
+  --gutter: clamp(16px, 2.3vw, 40px);
+  --row: clamp(48px, 6vw, 88px);
+  --radius-pill: 999px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
